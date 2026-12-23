@@ -1,6 +1,10 @@
-# camera-shot-counter
+# Shutter Counter
 
 **English** · [Русский](README.ru.md)
+
+<p align="center">
+  <img src="docs/readme/cover.en.webp" width="720" alt="Shutter Counter · example range of 12,000 to 13,000 shutter releases">
+</p>
 
 [![release](https://img.shields.io/github/v/release/therudywolf/camera-shot-counter)](https://github.com/therudywolf/camera-shot-counter/releases)
 [![build](https://github.com/therudywolf/camera-shot-counter/actions/workflows/build.yml/badge.svg)](https://github.com/therudywolf/camera-shot-counter/actions/workflows/build.yml)

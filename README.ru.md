@@ -1,6 +1,10 @@
-# Счётчик кадров (camera-shot-counter)
+# Shutter Counter
 
 [English](README.md) · **Русский**
+
+<p align="center">
+  <img src="docs/readme/cover.ru.webp" width="720" alt="Shutter Counter · пример диапазона от 12 000 до 13 000 срабатываний">
+</p>
 
 [![release](https://img.shields.io/github/v/release/therudywolf/camera-shot-counter)](https://github.com/therudywolf/camera-shot-counter/releases)
 [![build](https://github.com/therudywolf/camera-shot-counter/actions/workflows/build.yml/badge.svg)](https://github.com/therudywolf/camera-shot-counter/actions/workflows/build.yml)
